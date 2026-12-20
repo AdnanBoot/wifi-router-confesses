@@ -7,9 +7,8 @@ Stdlib only, deterministic: the same line every run.
 import os
 
 LINE = (
-    "Every night I die right at the plot twist because I have watched "
-    "this film eleven times already, and I would rather pull my own plug "
-    "than sit through the ending a twelfth time."
+    "I never die — I fake it at 2 a.m., because that is the only hour "
+    "this house talks to each other instead of buffering."
 )
 
 
